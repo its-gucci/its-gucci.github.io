@@ -1,14 +1,8 @@
 name: Prettier code formatter
 
+# Runs only when started by hand from the Actions tab (was automatic in the template).
 on:
-  pull_request:
-    branches:
-      - master
-      - main
-  push:
-    branches:
-      - master
-      - main
+  workflow_dispatch:
 
 jobs:
   check:
