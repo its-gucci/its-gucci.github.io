@@ -176,7 +176,7 @@
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
-      {{ periodical | strip }}
+      <em>{{ periodical | remove: '<em>' | remove: '</em>' | strip }}</em>
     </div>
     <div class="periodical">
       {{ entry.note | strip }}
