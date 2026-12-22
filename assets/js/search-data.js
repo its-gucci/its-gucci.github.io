@@ -67,6 +67,9 @@ ninja.data = [{
           section: "News",},{id: "news-cryohype-is-accepted-at-cvpr-2026-see-you-in-denver",
           title: 'CryoHype is accepted at CVPR 2026! See you in Denver :)',
           description: "",
+          section: "News",},{id: "news-cryonoo-our-self-distillation-approach-for-heterogeneous-cryo-em-reconstruction-is-accepted-to-iclr-2027",
+          title: 'CryoNOO, our self-distillation approach for heterogeneous cryo-EM reconstruction, is accepted to ICLR 2027!...',
+          description: "",
           section: "News",},{
         id: 'social-github',
         title: 'GitHub',
