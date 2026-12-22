@@ -1,9 +1,5 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
-
-"PhysRev":
-  url: https://journals.aps.org/
-
-"Vision":
-  color: "#009f36"
+# Optional: color or link the venue badge next to a paper. Keys match abbr={...} in papers.bib.
+# Venues not listed here use the site's link color.
+# "CVPR":
+#   url: https://cvpr.thecvf.com/
+#   color: "#00369f"

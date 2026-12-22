@@ -3,7 +3,8 @@ layout: page
 title: projects
 permalink: /projects/
 description: A growing collection of your cool projects.
-nav: true
+nav: false # to add this page to the menu, set this to true and delete the next line
+published: false
 nav_order: 3
 display_categories: [work, fun]
 horizontal: false

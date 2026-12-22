@@ -740,8 +740,14 @@ footer.sticky-bottom {
           background-color: var(--global-theme-color);
           margin-bottom: 0.5rem;
 
+          // white in light mode, dark in dark mode; badges with a custom
+          // color from _data/venues.yml keep white text
+          &:not([style]) {
+            color: var(--global-bg-color) !important;
+          }
+
           a {
-            color: white;
+            color: inherit;
 
             &:hover {
               text-decoration: none;
@@ -1341,4 +1347,49 @@ ninja-keys::part(ninja-input-wrapper) {
 ::highlight(search) {
   background-color: var(--global-theme-color);
   color: var(--global-text-color);
+}
+
+// Repository cards
+
+.repo-card {
+  display: block;
+  height: 100%;
+  padding: 1rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+  color: var(--global-text-color);
+
+  &:hover {
+    border-color: var(--global-hover-color);
+    color: var(--global-text-color);
+    text-decoration: none;
+  }
+
+  .repo-card-title {
+    margin-bottom: 0.5rem;
+    color: var(--global-theme-color);
+    font-weight: 500;
+    overflow-wrap: anywhere;
+  }
+
+  p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  small {
+    color: var(--global-text-color-light);
+  }
+}
+
+// Colored label for talks and honors in the "note" field of papers.bib
+
+.pub-honor {
+  display: inline-block;
+  padding: 0 0.5rem;
+  border-radius: 1rem;
+  background-color: var(--global-theme-color);
+  color: var(--global-bg-color); // white in light mode, dark in dark mode
+  font-size: 0.85em;
+  font-weight: 700;
 }

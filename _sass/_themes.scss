@@ -4,13 +4,30 @@
 
 @use "sass:color";
 
+// -----------------------------------------------------------------------------
+// LINK / ACCENT COLORS: edit these four lines to recolor the site.
+// Used for links, the active menu item, buttons, and venue badges.
+// Any CSS color works, e.g. #a51c30.
+// -----------------------------------------------------------------------------
+$link-light: #a51c30; // links in light mode
+$link-light-hover: #a51c30; // menu items and buttons on hover, light mode
+$link-dark: #f28b96; // links in dark mode
+$link-dark-hover: #f28b96; // menu items and buttons on hover, dark mode
+
+// Alternatives that stay readable on both backgrounds (light / dark):
+//   purple   #b509ac / #2698ba (template default)
+//   teal     #0f766e / #2dd4bf
+//   orange   #b45309 / #f58025
+//   blue     #0b5cad / #6cb2f7
+//   green    #1a7f37 / #4ac26b
+
 :root {
   --global-bg-color: #{$white-color};
   --global-code-bg-color: #{$code-bg-color-light};
   --global-text-color: #{$black-color};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$purple-color};
-  --global-hover-color: #{$purple-color};
+  --global-theme-color: #{$link-light};
+  --global-hover-color: #{$link-light-hover};
   --global-hover-text-color: #{$white-color};
   --global-footer-bg-color: #{$grey-color-dark};
   --global-footer-text-color: #{$grey-color-light};
@@ -80,9 +97,9 @@ html[data-theme="dark"] {
   --global-code-bg-color: #{$code-bg-color-dark};
   --global-text-color: #{$grey-color-light};
   --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$cyan-color};
-  --global-hover-color: #{$cyan-color};
-  --global-hover-text-color: #{$white-color};
+  --global-theme-color: #{$link-dark};
+  --global-hover-color: #{$link-dark-hover};
+  --global-hover-text-color: #{$grey-color-dark};
   --global-footer-bg-color: #{$grey-color-light};
   --global-footer-text-color: #{$grey-color-dark};
   --global-footer-link-color: #{$black-color};

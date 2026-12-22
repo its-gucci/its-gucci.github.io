@@ -3,7 +3,8 @@ layout: profiles
 permalink: /people/
 title: people
 description: members of the lab or group
-nav: true
+nav: false # to add this page to the menu, set this to true and delete the next line
+published: false
 nav_order: 7
 
 profiles:

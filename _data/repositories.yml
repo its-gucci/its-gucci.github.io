@@ -1,14 +1,19 @@
-github_users:
-  - torvalds
-  - alshedivat
+# Uncomment to show a GitHub stats card (it includes a letter grade, and is an
+# image from a third-party service that is sometimes unavailable):
+# github_users:
+#   - its-gucci
 
-repo_description_lines_max: 2
-
+# Cards on the repositories page. "description" and "language" are optional.
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - repo: ml-struct-bio/cryoHYPE
+    description: "[CVPR 2026] CryoHype: Transformer-based hypernetwork for heterogeneous Cryo-EM reconstruction"
+    language: Python
+  - repo: its-gucci/partially-observed-neural-processes
+    description: "[ICCV 2023] Generalizable Neural Fields as Partially Observed Neural Processes"
+    language: Python
+  - repo: its-gucci/capturing-implicit-hierarchical-structure
+    description: "[NeurIPS 2021] Capturing implicit hierarchical structure in 3D biomedical images with self-supervised hyperbolic representations"
+    language: Python
+  - repo: its-gucci/staying-in-shape
+    description: "[UAI 2021] Staying in Shape: Learning Invariant Shape Representations using Contrastive Learning"
+    language: Python
